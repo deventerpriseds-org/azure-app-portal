@@ -2,9 +2,16 @@
 
 ### 🔗 Live: **https://wonderful-plant-05e79410f.7.azurestaticapps.net**
 
-One place to see **every Azure Static Web App** in the subscription — with
-human-readable display names and descriptions — so auto-generated hostnames
+One place to see **every app you create** in the subscription (Static Web Apps,
+Container Apps such as MCP servers, plus outside apps like Lovable) with
+human-readable display names and descriptions, so auto-generated hostnames
 like `purple-ground-0f377120f` never get lost or forgotten.
+
+**MCP connectors:** a card shows a copyable **MCP connector URL** when the
+resource carries the tag `mcp-path` (for example `/api/public/mcp` or `/sse`,
+set by the app's deploy workflow), or when you paste one in the card's Edit
+form. Paste it into Claude (Settings, Connectors, Add custom connector) or
+ChatGPT (developer-mode connector).
 
 This is a **standalone** app: its own repo, its own Static Web App, its own URL.
 It is fully separate from the job-application platform.
